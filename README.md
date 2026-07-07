@@ -1,7 +1,7 @@
-# Hi everyone
+# Hi everyone!
 
-i'm a 22 years old Cybersecurity student, passsionated with offensive security, building tools and programing. 
-My goal is work hard to help the world be a safiest place :)
+I'm a 22-year-old Cybersecurity student passionate about offensive security, tool development, and programming. 
+Driven to work hard and make the world a safer place :)
 
 # Tools and Skills:
 
